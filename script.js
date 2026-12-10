@@ -55,6 +55,7 @@ if (projectForm && formStatus) {
         name: String(formData.get("name") || "").trim(),
         email: String(formData.get("email") || "").trim(),
         website: String(formData.get("website") || "").trim() || "Not provided",
+        referral_source: String(formData.get("referral_source") || "").trim() || "Not provided",
         project: String(formData.get("project") || "").trim(),
         message: String(formData.get("message") || "").trim(),
       };
