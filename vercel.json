@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/black-hills-web-design.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/black-hills-web-design",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
