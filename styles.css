@@ -1509,3 +1509,22 @@ footer {
   }
 
 }
+
+.client-reviews {
+  background: var(--cream-light);
+  border-block: 1px solid var(--line);
+  padding: clamp(48px, 6vw, 96px) var(--page-pad);
+}
+.client-reviews h2 { margin: 0 auto 2rem; max-width: 1200px; font: 600 .81rem var(--sans); letter-spacing: .15em; text-transform: uppercase; color: var(--rust); }
+.review-pair { display: grid; max-width: 1200px; margin: auto; gap: 3rem; grid-template-columns: 1fr 1fr; }
+.review-pair figure { margin: 0; border-top: 1px solid var(--line); padding-top: 1.4rem; }
+.review-pair [role="img"] { color: var(--rust); letter-spacing: .18em; }
+.review-pair blockquote { margin: 1rem 0 1.5rem; font: 500 clamp(1.65rem, 2.35vw, 2.2rem)/1.2 var(--serif); }
+.review-pair figcaption, .review-pair details { font-size: .95rem; color: var(--charcoal); }
+.review-pair strong { color: var(--ink); }
+.review-pair summary { cursor: pointer; padding: .8rem 0; color: var(--rust); font-weight: 600; width: fit-content; }
+.review-pair summary:hover { text-decoration: underline; }
+.review-pair details p { margin: 0 0 1em; }
+@media (max-width: 760px) {
+  .review-pair { grid-template-columns: 1fr; gap: 1.5rem; }
+}
