@@ -232,6 +232,15 @@
         width: 100%;
       }
     }
+
+    .client-reviews .review-pair {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.5rem, 3vw, 3rem);
+    }
+
+    @media (max-width: 960px) {
+      .client-reviews .review-pair { grid-template-columns: 1fr; gap: 1.5rem; }
+    }
   </style>
 <!-- Vercel Web Analytics -->
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -721,6 +730,15 @@
           <details>
             <summary>Read full review</summary>
             <p>I recently hired Painted Gate to rebuild my existing website. David listened carefully to what I wanted out of a new website, he was an excellent prompt communicator, he got the whole project done very accurately and quickly and he fulfilled every single goal I set out for my website. Plus, I felt it was reasonably priced and I thought that I more than got my moneys worth. In my dealings with the owner of Painted Gate, David, It did not take me long to have complete trust and confidence in him. I have no hesitation in vouching for David at Painted Gate.</p>
+          </details>
+        </figure>
+        <figure>
+          <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
+          <blockquote>“Painted Gate Creative, David, was great to work with.”</blockquote>
+          <figcaption><strong>Ronda Mills</strong><br>West Coast Artists</figcaption>
+          <details>
+            <summary>Read full review</summary>
+            <p>He was through and attentive to my specific needs. His work is professional and done in a speedy manner.</p>
           </details>
         </figure>
       </div>
