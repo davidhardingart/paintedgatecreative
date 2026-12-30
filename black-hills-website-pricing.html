@@ -60,8 +60,9 @@
     .guide .actions {display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
     @media(max-width:820px){.guide .pair,.guide .costs article {grid-template-columns:minmax(0,1fr);gap:1.35rem}.guide .examples {gap:3rem}}
   </style>
-</head>
+<style>.qa-skip{position:fixed;inset:8px auto auto 8px;z-index:2147483647;padding:12px 16px;background:#fff;color:#161616;border:2px solid currentColor;transform:translateY(calc(-100% - 16px))}.qa-skip:focus{transform:none}</style></head>
 <body>
+<a class="qa-skip" href="#top">Skip to content</a>
 
   <!-- ========================================
        HEADER
@@ -104,7 +105,7 @@
   </header>
 
   
-<main class="guide" id="top">
+<main class="guide" id="top" tabindex="-1">
   <section class="pair">
     <div>
       <p class="kicker">Painted Gate Creative · Spearfish, SD</p>
